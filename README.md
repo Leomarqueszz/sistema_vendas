@@ -1,2 +1,11 @@
-# sistema_vendas
-Sistemas de controle e gestão de estoque e vendas em Python.
+# Sistema de Controle de Vendas
+Sistema desenvolvido para gerenciar produtos e registrar vendas, com atualização automática do estoque.
+
+## Funcionalidades
+- Cadastro de produtos com preço e estoque inicial.
+- Registro de vendas com redução automática do estoque.
+- Validação de estoque para evitar números negativos.
+
+## Tecnologias
+ Python 
+ SQLite
