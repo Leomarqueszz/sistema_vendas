@@ -7,5 +7,5 @@ Sistema desenvolvido para gerenciar produtos e registrar vendas, com atualizaç�
 - Validação de estoque para evitar números negativos.
 
 ## Tecnologias
- Python 
- SQLite
+ - Python 
+ - SQLite
